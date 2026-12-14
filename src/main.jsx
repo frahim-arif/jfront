@@ -21,7 +21,7 @@ import Payment from "./Payment";
 import Apply from "./pages/Apply.jsx";
 import OfferJob from "./components/OfferJob.jsx";
 import WorkingWorkers from "./pages/WorkingWorkers.jsx";
-import HealthcareJobs from "./HealthcareJobs";
+
 
 // Worker pages
 import WorkerRegister from "./pages/WorkerRegister.jsx";
@@ -77,11 +77,7 @@ const router = createBrowserRouter([
     element: <WorkingWorkers />,
   },
 
-  // Healthcare jobs
-  {
-    path: "/healthcare-jobs",
-    element: <HealthcareJobs />,
-  },
+ 
 
   // Payment
   {
