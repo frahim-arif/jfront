@@ -884,7 +884,7 @@ export default function App() {
 </div>
 
  {/* WORKER REGISTRATION OFFER */}
-      <OfferBanner onRegister={() => navigate("/worker-register")} />
+      {/* <OfferBanner onRegister={() => navigate("/worker-register")} /> */}
 
       {/* ACTION AREA */}
       <GetStartedPanel
@@ -984,10 +984,7 @@ export default function App() {
         is24x7={true}
       />
 
-      {/* HEALTHCARE JOBS */}
-      <section id="healthcare-jobs" className="scroll-mt-24">
-        <HealthcareJobs />
-      </section>
+     
 
       {/* APPLICATION MODAL */}
       {selectedJob && (
