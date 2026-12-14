@@ -884,7 +884,7 @@ export default function App() {
 </div>
 
  {/* WORKER REGISTRATION OFFER */}
-      {/* <OfferBanner onRegister={() => navigate("/worker-register")} /> */}
+      <OfferBanner onRegister={() => navigate("/worker-register")} />
 
       {/* ACTION AREA */}
       <GetStartedPanel
